@@ -1,0 +1,10 @@
+# MaskCam — laptop webcam edition
+# Install with:  pip install -r requirements.txt
+
+tensorflow>=2.13.0         # Keras backend (includes keras)
+opencv-python>=4.8.0       # Webcam capture + Haar Cascade
+norfair>=2.2.0             # Norfair tracker
+paho-mqtt>=1.6.1           # MQTT publisher
+numpy>=1.24.0
+streamlit>=1.32.0          # Web GUI dashboard
+pandas>=2.0.0              # Dashboard data handling

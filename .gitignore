@@ -1,0 +1,13 @@
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model file (too large for GitHub)
+*.h5
+
+# Temporary files
+temp.jpg
+*.log
